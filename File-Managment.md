@@ -1,0 +1,1 @@
+Create a folder to move all code into + text files to help with not caring as much as to where the program is in the hard drive
